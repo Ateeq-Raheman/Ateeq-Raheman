@@ -52,7 +52,3 @@
 ---
 
 > "Documenting is very, very hard; it's time-consuming. To do it right, you've got to do it like programming." — Ken Thompson
-
----
-
-![Profile Views](https://visitcount.itsvg.in/api?id=Ateeq-Raheman&icon=0&color=0)
