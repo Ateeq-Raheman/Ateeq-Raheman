@@ -26,26 +26,26 @@
 
 ## GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Ateeq-Raheman&theme=default&hide_border=true&bg_color=ffffff&text_color=000000&title_color=000000)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ateeq-Raheman&theme=default&hide_border=true&bg_color=ffffff&text_color=000000&title_color=000000&show_icons=true)
 
-![Streak](https://nirzak-streak-stats.vercel.app/?user=Ateeq-Raheman&theme=default&hide_border=true&background=ffffff)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Ateeq-Raheman&theme=default&background=ffffff&stroke=000000&ring=000000)
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ateeq-Raheman&theme=default&hide_border=true&bg_color=ffffff&text_color=000000&title_color=000000&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ateeq-Raheman&theme=default&hide_border=true&bg_color=ffffff&text_color=000000&title_color=000000&layout=compact)
 
 ---
 
 ## Highlights
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Ateeq-Raheman&theme=flat&no-frame=true&no-bg=true&margin-w=4&row=1)
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Ateeq-Raheman&theme=flat&no-frame=true&no-bg=true&margin-w=4&row=1)
 
-![Top Repos](https://github-contributor-stats.vercel.app/api?username=Ateeq-Raheman&limit=5&theme=default&combine_all_yearly_contributions=true)
+![Top Contributions](https://github-contributor-stats.vercel.app/api?username=Ateeq-Raheman&limit=5&theme=default&combine_all_yearly_contributions=true)
 
 ---
 
 ## Quote
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default)
+![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default)
 
 ---
 
-![Views](https://visitcount.itsvg.in/api?id=Ateeq-Raheman&icon=0&color=0)
+![Profile Views](https://visitcount.itsvg.in/api?id=Ateeq-Raheman&icon=0&color=0)
