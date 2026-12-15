@@ -6,7 +6,7 @@
 
 ## Connect
 
-[Instagram](https://instagram.com/ateeq_raheman) • [LinkedIn](https://linkedin.com/in/ateeq-ur-raheman-a3526b263) • [Email](mailto:ateeqraheman001195@gmail.com) • [GitHub](https://github.com/Ateeq-Raheman)
+[Instagram](https://instagram.com/ateeq_raheman) • [LinkedIn](https://linkedin.com/in/ateeq-ur-raheman-a3526b263) • [Email](mailto:ateeqraheman001195@gmail.com) 
 
 ---
 
