@@ -26,25 +26,32 @@
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ateeq-Raheman&theme=default&hide_border=true&bg_color=ffffff&text_color=000000&title_color=000000&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ateeq-Raheman&theme=default&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Ateeq-Raheman&theme=default&background=ffffff&stroke=000000&ring=000000)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ateeq-Raheman&theme=default&hide_border=true&bg_color=ffffff&text_color=000000&title_color=000000&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ateeq-Raheman&theme=default&hide_border=true&layout=compact)
 
 ---
 
-## Highlights
+## Achievements
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Ateeq-Raheman&theme=flat&no-frame=true&no-bg=true&margin-w=4&row=1)
-
-![Top Contributions](https://github-contributor-stats.vercel.app/api?username=Ateeq-Raheman&limit=5&theme=default&combine_all_yearly_contributions=true)
+- **92 Commits** last year
+- **38 Pull Requests** contributed
+- **14 Repositories** contributed to
+- **3 Open Issues** tracked
 
 ---
 
-## Quote
+## Featured Projects
 
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default)
+- [zatca_erpgulf](https://github.com/Ateeq-Raheman/zatca_erpgulf) - B+
+- [st_automation](https://github.com/Ateeq-Raheman/st_automation) - B
+- [st_crm_helper](https://github.com/Ateeq-Raheman/st_crm_helper) - B
+- [srconst](https://github.com/Ateeq-Raheman/srconst) - B
+- [standard_touch](https://github.com/Ateeq-Raheman/standard_touch) - B
+
+---
+
+> "Documenting is very, very hard; it's time-consuming. To do it right, you've got to do it like programming." — Ken Thompson
 
 ---
 
